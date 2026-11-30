@@ -1,0 +1,6 @@
+{
+  "name": "Dona",
+  "description": "Smart health, nutrition, and expense tracker with Dona AI assistant featuring multi-model Groq fallback and local pre-calculation for long date ranges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

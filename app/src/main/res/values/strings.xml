@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dona</string>
+    <string name="widget_burn_down_title">Daily Burn Down</string>
+    <string name="widget_burn_down_desc">View your remaining daily calories and spending budget at a glance.</string>
+</resources>
